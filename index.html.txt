@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #fff0f5;
+        }
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Dearest Wife ❤️</h1>
+    <p>Just wanted to say I love you!</p>
+    <img src="your-image.jpg" alt="Love Image">
+</body>
+</html>
